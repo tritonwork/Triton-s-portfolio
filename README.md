@@ -14,9 +14,9 @@ An omni-channel retail AI agent that proactively handles out-of-stock order canc
 
 | Area | Project | Focus |
 |---|---|---|
-| **Machine Learning** | Machine Learning Models for a Beer Dataset (`.ipynb`) | Supervised modeling, feature engineering, and model evaluation |
-| **Reinforcement Learning & Search** | Dijkstra's Algorithm, Value & Policy Iteration | Shortest-path graph search and Markov Decision Process (MDP) dynamic programming |
-| **Operations Research** | Linear Programming & Integer Programming | Constrained optimization modeling and decision analysis |
+| **Machine Learning** | [Machine Learning Models for a Beer Dataset (`.ipynb`)](https://github.com/tritonwork/Triton-s-portfolio/blob/main/machine%20learning%20models%20for%20a%20beer%20dataset.ipynb) | Supervised modeling, feature engineering, and model evaluation |
+| **Reinforcement Learning & Search** | [Dijkstra's Algorithm, Value & Policy Iteration](https://github.com/tritonwork/Triton-s-portfolio/blob/main/Dijkstra's%20algorithm%2C%20Value%20%26%20Policy%20Iteration%20from%20scratch.ipynb) | Shortest-path graph search and Markov Decision Process (MDP) dynamic programming |
+| **Operations Research** | [Linear Programming & Integer Programming](https://github.com/tritonwork/Triton-s-portfolio/blob/main/Linear%20Programming%20and%20Interger%20Programming%20from%20scratch.ipynb) | Constrained optimization modeling and decision analysis |
 | **Business Intelligence** | [Tableau Sales Dashboards](./Tableau%20Sales%20Dashboards.pdf) | Interactive KPI reporting and executive sales visualization |
 
 ## Core Skills & Tooling
